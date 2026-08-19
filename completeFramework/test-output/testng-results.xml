@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-19T13:49:22 IST" name="Suite" finished-at="2026-08-19T13:49:52 IST" duration-ms="30914">
+    <groups>
+      <group name="Purchase">
+        <method signature="Login.submitOrder(java.util.HashMap)[pri:0, instance:completeFramework.Login@53dbe163]" name="submitOrder" class="completeFramework.Login"/>
+      </group> <!-- Purchase -->
+      <group name="error">
+        <method signature="ErrorValidation.LoginErrorValidation()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" name="LoginErrorValidation" class="completeFramework.ErrorValidation"/>
+      </group> <!-- error -->
+    </groups>
+    <test started-at="2026-08-19T13:49:22 IST" name="Error Validation Test" finished-at="2026-08-19T13:49:50 IST" duration-ms="28034">
+      <class name="completeFramework.ErrorValidation">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:22 IST" name="launchApp" finished-at="2026-08-19T13:49:30 IST" duration-ms="7888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:30 IST" name="LoginErrorValidation" finished-at="2026-08-19T13:49:30 IST" duration-ms="702" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:30 IST" name="tearDown" finished-at="2026-08-19T13:49:31 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:31 IST" name="launchApp" finished-at="2026-08-19T13:49:36 IST" duration-ms="5106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="ProductErrorValidation()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:36 IST" name="ProductErrorValidation" finished-at="2026-08-19T13:49:49 IST" duration-ms="13835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:completeFramework.ErrorValidation@604c5de8]" started-at="2026-08-19T13:49:49 IST" name="tearDown" finished-at="2026-08-19T13:49:50 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- completeFramework.ErrorValidation -->
+    </test> <!-- Error Validation Test -->
+    <test started-at="2026-08-19T13:49:22 IST" name="Submit Order Test" finished-at="2026-08-19T13:49:52 IST" duration-ms="30914">
+      <class name="completeFramework.Login">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:22 IST" name="launchApp" finished-at="2026-08-19T13:49:28 IST" duration-ms="5940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:28 IST" name="submitOrder" data-provider="testData" finished-at="2026-08-19T13:49:38 IST" duration-ms="10049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Rowdy@789, product=ZARA COAT 3, email=testersit32@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:38 IST" name="tearDown" finished-at="2026-08-19T13:49:38 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:38 IST" name="launchApp" finished-at="2026-08-19T13:49:40 IST" duration-ms="2109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:40 IST" name="submitOrder" data-provider="testData" finished-at="2026-08-19T13:49:49 IST" duration-ms="9278" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Reddy@1234, product=ADIDAS ORIGINAL, email=Reddy1234@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:49 IST" name="tearDown" finished-at="2026-08-19T13:49:50 IST" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:50 IST" name="launchApp" finished-at="2026-08-19T13:49:51 IST" duration-ms="1420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="OrderHistory()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:51 IST" name="OrderHistory" finished-at="2026-08-19T13:49:52 IST" depends-on-methods="completeFramework.Login.submitOrder" duration-ms="1131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:completeFramework.Login@53dbe163]" started-at="2026-08-19T13:49:52 IST" name="tearDown" finished-at="2026-08-19T13:49:52 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- completeFramework.Login -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
